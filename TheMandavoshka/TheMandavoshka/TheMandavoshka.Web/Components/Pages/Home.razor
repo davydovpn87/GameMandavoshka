@@ -1,0 +1,116 @@
+@page "/"
+@rendermode InteractiveServer
+@layout TheMandavoshka.Web.Components.Layout.GameLayout
+@using TheMandavoshka.ApiService.Game
+@implements IDisposable
+<PageTitle>Игра на четверых</PageTitle>
+<div class="game-screen"><section class="game-info" aria-label="Управление игрой">
+@if(game.Winner is not null){<h2 style="color:@Color(game.Winner.Color)">Победитель: @Name(game.Winner.Color)!</h2>}
+<div class="roll-controls"><button class="btn roll-button" style="--player-color:@Color(game.Current.Color);--player-ink:@(game.Current.Color==PlayerColor.Yellow ? "#241c0b" : "#ffffff")" title="Бросить кубики" aria-label="@($"Бросить кубики. Ход: {Name(game.Current.Color)}")" disabled="@(!started || !game.Awaiting || game.Winner!=null || IsBot || animating)" @onclick="Roll"><span>@if(started){<text>Ход:</text><br />@Name(game.Current.Color)}else{<text>Ожидание старта</text>}</span></button></div>
+@if(game.Roll!=null){<div class="rolled-dice" aria-label="Результат броска"><div><Dice Value="game.Roll.Higher" /></div><div><Dice Value="game.Roll.Lower" /></div></div>}
+
+@if(!game.Awaiting && game.Winner==null){<p>Сейчас ходим на <b>@game.Die</b></p>}
+<section class="player-stats" aria-label="Статистика игроков"><h3>Статистика игроков</h3><div class="players">
+@foreach(var p in game.Players){<div class="player-card" style="border-top:4px solid @Color(p.Color)"><b>@Name(p.Color)</b><select disabled="@(started && game.Winner is null)" class="control-select" aria-label="@($"Управление: {Name(p.Color)}")" @bind="settings[(int)p.Color]">@foreach(var control in Enum.GetValues<PlayerControl>()){<option value="@control">@ControlName(control)</option>}</select><small class="active-control">@(started ? $"Сейчас: {ControlName(active[(int)p.Color])}" : "Игра ещё не началась")</small><div class="score"><span>Убийства <strong>@p.Kills</strong></span><span>Смерти <strong>@p.Deaths</strong></span></div><small>В резерве: @p.Pieces.Count(f=>f.State==PieceState.Reserve) · Дома: @p.Pieces.Count(f=>f.StepsTravelled>40)</small></div>}
+</div>
+</section><p>Сначала больший кубик, затем меньший. Шестёрка выпускает фишку. Движение против часовой стрелки. Победа — занять четыре клетки своего дома.</p>
+<p class="settings-hint">Выберите роли и нажмите «Новая игра». Во время партии «Новая игра» остановит игру и откроет выбор ролей. Повторное нажатие запустит новую партию.</p><button class="btn btn-outline-secondary restart-button" @onclick="Restart">Новая игра</button>
+</section><section class="game-field" aria-label="Игровое поле">
+<div class="board @(game.Winner is not null ? "won" : "")" style="--winner-color:@(game.Winner is not null ? Color(game.Winner.Color) : "transparent")">
+<svg class="arrows" viewBox="0 0 110 110" aria-label="Автоматические переходы по стрелкам">
+<defs><marker id="arrowhead" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0,0 L5,2.5 L0,5" fill="#c02635" /></marker></defs>
+@foreach(var arrow in game.Board.Arrows){
+ var x1=arrow.From.X*10+5; var y1=arrow.From.Y*10+5;
+ var x2=arrow.To.X*10+5; var y2=arrow.To.Y*10+5;
+ <path d="@($"M{x1},{y1} L{x2},{y2}")" />
+}
+</svg>
+<svg class="pieces-layer" viewBox="0 0 110 110" aria-label="Фишки игроков">
+@foreach(var hit in explosions){<g class="capture-burst" transform="@($"translate({hit.X*10+5} {hit.Y*10+5})")"><circle class="burst-ring" r="3" /><path class="burst-rays" d="M0,-6 V-4 M0,4 V6 M-6,0 H-4 M4,0 H6 M-4,-4 L-3,-3 M3,3 L4,4 M4,-4 L3,-3 M-3,3 L-4,4" /></g>}
+@foreach(var player in game.Players){
+ @foreach(var token in player.Pieces){
+  @if(DisplayPosition(token) is Position location){
+   <g @key="token" class="moving-piece" style="transform:translate(@(location.X*10+5)px, @(location.Y*10+5)px)" aria-label="@($"{Name(token.Owner)}, фишка {token.Number}")">
+    <g fill="@Color(token.Owner)" stroke="#ffffff" stroke-width=".3">
+    @switch(token.Owner){
+     case PlayerColor.Blue: <rect x="-3.5" y="-3.5" width="7" height="7" rx=".5" /> break;
+     case PlayerColor.Yellow: <polygon points="0,-4.2 1.2,-1.4 4.2,-1.3 1.9,.8 2.6,3.8 0,2.2 -2.6,3.8 -1.9,.8 -4.2,-1.3 -1.2,-1.4" /> break;
+     case PlayerColor.Red: <circle r="3.6" /> break;
+     case PlayerColor.Green: <polygon points="0,-4.2 4,3.5 -4,3.5" /> break;
+    }
+    </g>
+    <text y="@(token.Owner==PlayerColor.Green ? 1.9 : 1.3)" text-anchor="middle" fill="@(token.Owner==PlayerColor.Yellow ? "#241c0b" : "white")" font-size="3.4" font-weight="700">@token.Number</text>
+   </g>
+  }
+ }
+}
+</svg>
+@for(int y=0;y<11;y++){
+ @for(int x=0;x<11;x++){
+  var pos=new Position(x,y);
+  if(game.Board.IsPlayable(pos)){
+   var cell=game.Board.GetCell(pos);
+   var moves=game.Moves().Where(m=>m.Landing==pos).ToArray();
+
+   var start=game.Players.FirstOrDefault(p=>GameSession.Route(p.Color,0)==pos);
+   <button class="cell @(moves.Length>0?"legal":"") @(game.Board.Arrows.Any(a=>a.From==pos)?"arrow-entry":"") @(game.Board.Arrows.Any(a=>a.To==pos)?"arrow-exit":"")" style="grid-column:@(x+1);grid-row:@(y+1);border-color:@(cell.HomeOwner is PlayerColor c?Color(c):"#64748b")" disabled="@(!started || moves.Length==0 || IsBot || animating)" @onclick="()=>Choose(moves)" aria-label="@($"Клетка {x}, {y}")">
+   @if(start!=null){<span style="color:@Color(start.Color)">◆</span>}
+   else if(cell.HomeOwner!=null){<span style="color:@Color(cell.HomeOwner.Value)">●</span>}
+   </button>
+  }
+ }
+}
+</div>
+</section></div>
+@code {
+ GameSession game=new();
+ PlayerControl[] settings = new PlayerControl[4];
+ PlayerControl[] active = new PlayerControl[4];
+ int generation;
+ bool disposed;
+ bool started;
+ bool animating; Piece? moving; Position? animatedPosition; Position[] explosions=[];
+ Position? DisplayPosition(Piece token)=>token==moving ? animatedPosition : token.Position;
+ bool IsBot => active[(int)game.Current.Color] != PlayerControl.Human;
+ async Task Roll(){if(!started || animating || IsBot || !game.Awaiting || game.Winner!=null)return;game.Throw();await RunBots();}
+ async Task Choose(Move[] moves){if(!started || animating || IsBot || moves.Length==0)return;await AnimateMove(moves.OrderBy(m=>m.Number).First());await RunBots();}
+ async Task Restart(){
+ var wasRunning=started && game.Winner is null;
+ generation++;started=false;animating=false;moving=null;animatedPosition=null;explosions=[];game=new();
+ if(wasRunning)return;
+ active=(PlayerControl[])settings.Clone();started=true;await RunBots();
+}
+async Task AnimateMove(Move move){
+ var run=generation;
+ var session=game;
+ animating=true;
+ moving=game.Current.Pieces.Single(p=>p.Number==move.Number);
+ animatedPosition=moving.Position ?? move.Landing;
+ StateHasChanged();await Task.Delay(20);
+ if(disposed || run!=generation)return;
+ animatedPosition=move.Landing;StateHasChanged();await Task.Delay(330);
+ if(disposed || run!=generation)return;
+ if(move.Landing!=move.Destination){
+  animatedPosition=move.Destination;StateHasChanged();await Task.Delay(330);
+  if(disposed || run!=generation)return;
+ }
+ explosions=session.Players.Where(p=>p!=session.Current).SelectMany(p=>p.Pieces)
+  .Where(p=>p.Position==move.Landing || p.Position==move.Destination).Select(p=>p.Position!.Value).Distinct().ToArray();
+ session.Play(move);moving=null;animatedPosition=null;StateHasChanged();
+ if(explosions.Length>0){await Task.Delay(350);if(disposed || run!=generation)return;explosions=[];}
+ animating=false;
+}
+ async Task RunBots(){
+  var run=generation;
+  while(started && !disposed && run==generation && game.Winner==null && IsBot){
+   StateHasChanged();await Task.Delay(500);
+   if(disposed || run!=generation)return;
+   if(game.Awaiting)game.Throw();else await AnimateMove(BotStrategy.Choose(game,active[(int)game.Current.Color]));
+  }
+  if(!disposed)StateHasChanged();
+ }
+ public void Dispose(){disposed=true;generation++;}
+ static string ControlName(PlayerControl c)=>c switch {PlayerControl.Human=>"Человек",PlayerControl.Killer=>"Бот-убийца",PlayerControl.Peaceful=>"Миролюбивый бот",PlayerControl.Normal=>"Обычный бот",_=>"Целеустремлённый бот"};
+ static string Name(PlayerColor c)=>c switch {PlayerColor.Blue=>"Когтевран",PlayerColor.Yellow=>"Пуффендуй",PlayerColor.Red=>"Гриффиндор",_=>"Слизерин"};
+ static string Color(PlayerColor c)=>c switch {PlayerColor.Blue=>"#234e87",PlayerColor.Yellow=>"#e9b72f",PlayerColor.Red=>"#9f2636",_=>"#216448"};
+}

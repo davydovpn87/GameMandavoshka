@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TheMandavoshka.ApiService/TheMandavoshka.ApiService.csproj" />
+  <Project Path="TheMandavoshka.AppHost/TheMandavoshka.AppHost.csproj" />
+  <Project Path="TheMandavoshka.ServiceDefaults/TheMandavoshka.ServiceDefaults.csproj" />
+  <Project Path="TheMandavoshka.Web/TheMandavoshka.Web.csproj" />
+</Solution>

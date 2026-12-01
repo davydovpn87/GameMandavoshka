@@ -1,0 +1,68 @@
+is_global = true
+build_property.TargetFramework = net11.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v11.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EntryPointFilePath = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = TheMandavoshka.Web
+build_property.RootNamespace = TheMandavoshka.Web
+build_property.ProjectDir = C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\TheMandavoshka.Web\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 11.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\TheMandavoshka.Web
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 11.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Development/Projects/AI_photo_sorter/TheMandavoshka/TheMandavoshka/TheMandavoshka.Web/Components/App.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Development/Projects/AI_photo_sorter/TheMandavoshka/TheMandavoshka/TheMandavoshka.Web/Components/Pages/Counter.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDb3VudGVyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Development/Projects/AI_photo_sorter/TheMandavoshka/TheMandavoshka/TheMandavoshka.Web/Components/Pages/Error.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Development/Projects/AI_photo_sorter/TheMandavoshka/TheMandavoshka/TheMandavoshka.Web/Components/Pages/Weather.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xXZWF0aGVyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Development/Projects/AI_photo_sorter/TheMandavoshka/TheMandavoshka/TheMandavoshka.Web/Components/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSb3V0ZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Development/Projects/AI_photo_sorter/TheMandavoshka/TheMandavoshka/TheMandavoshka.Web/Components/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xfSW1wb3J0cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Development/Projects/AI_photo_sorter/TheMandavoshka/TheMandavoshka/TheMandavoshka.Web/Components/Dice.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xEaWNlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-b01pyr33qg
+
+[C:/Development/Projects/AI_photo_sorter/TheMandavoshka/TheMandavoshka/TheMandavoshka.Web/Components/Layout/GameLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcR2FtZUxheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-o576xs6zae
+
+[C:/Development/Projects/AI_photo_sorter/TheMandavoshka/TheMandavoshka/TheMandavoshka.Web/Components/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTWFpbkxheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-1kn8fd6u19
+
+[C:/Development/Projects/AI_photo_sorter/TheMandavoshka/TheMandavoshka/TheMandavoshka.Web/Components/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTmF2TWVudS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-2jevf17x3b
+
+[C:/Development/Projects/AI_photo_sorter/TheMandavoshka/TheMandavoshka/TheMandavoshka.Web/Components/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xIb21lLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-tdrxr643cp

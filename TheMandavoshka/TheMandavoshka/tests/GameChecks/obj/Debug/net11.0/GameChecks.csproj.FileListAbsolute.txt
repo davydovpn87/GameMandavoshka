@@ -1,0 +1,16 @@
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\bin\Debug\net11.0\GameChecks.exe
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\bin\Debug\net11.0\GameChecks.deps.json
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\bin\Debug\net11.0\GameChecks.runtimeconfig.json
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\bin\Debug\net11.0\GameChecks.runtimeconfig.dev.json
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\bin\Debug\net11.0\GameChecks.dll
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\bin\Debug\net11.0\GameChecks.pdb
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\obj\Debug\net11.0\GameChecks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\obj\Debug\net11.0\GameChecks.AssemblyInfoInputs.cache
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\obj\Debug\net11.0\GameChecks.AssemblyInfo.cs
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\obj\Debug\net11.0\GameChecks.csproj.CoreCompileInputs.cache
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\obj\Debug\net11.0\GameChecks.dll
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\obj\Debug\net11.0\refint\GameChecks.dll
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\obj\Debug\net11.0\GameChecks.pdb
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\obj\Debug\net11.0\GameChecks.genruntimeconfig.cache
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\obj\Debug\net11.0\ref\GameChecks.dll
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\tests\GameChecks\obj\Debug\net11.0\GameChecks.csproj.Up2Date

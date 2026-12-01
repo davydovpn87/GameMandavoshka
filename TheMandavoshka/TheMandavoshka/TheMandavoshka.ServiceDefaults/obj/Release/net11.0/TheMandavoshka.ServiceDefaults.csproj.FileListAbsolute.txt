@@ -1,0 +1,13 @@
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\TheMandavoshka.ServiceDefaults\bin\Release\net11.0\TheMandavoshka.ServiceDefaults.deps.json
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\TheMandavoshka.ServiceDefaults\bin\Release\net11.0\TheMandavoshka.ServiceDefaults.dll
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\TheMandavoshka.ServiceDefaults\bin\Release\net11.0\TheMandavoshka.ServiceDefaults.pdb
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\TheMandavoshka.ServiceDefaults\obj\Release\net11.0\TheMandavoshka.ServiceDefaults.csproj.AssemblyReference.cache
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\TheMandavoshka.ServiceDefaults\obj\Release\net11.0\TheMandavoshka.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\TheMandavoshka.ServiceDefaults\obj\Release\net11.0\TheMandavoshka.ServiceDefaults.AssemblyInfoInputs.cache
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\TheMandavoshka.ServiceDefaults\obj\Release\net11.0\TheMandavoshka.ServiceDefaults.AssemblyInfo.cs
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\TheMandavoshka.ServiceDefaults\obj\Release\net11.0\TheMandavoshka.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\TheMandavoshka.ServiceDefaults\obj\Release\net11.0\TheMandavoshka.ServiceDefaults.dll
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\TheMandavoshka.ServiceDefaults\obj\Release\net11.0\refint\TheMandavoshka.ServiceDefaults.dll
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\TheMandavoshka.ServiceDefaults\obj\Release\net11.0\TheMandavoshka.ServiceDefaults.pdb
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\TheMandavoshka.ServiceDefaults\obj\Release\net11.0\ref\TheMandavoshka.ServiceDefaults.dll
+C:\Development\Projects\AI_photo_sorter\TheMandavoshka\TheMandavoshka\TheMandavoshka.ServiceDefaults\obj\Release\net11.0\TheManda.3FE527B6.Up2Date

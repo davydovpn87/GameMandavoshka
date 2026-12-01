@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Development\\Projects\\AI_photo_sorter\\TheMandavoshka\\TheMandavoshka\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AFF9C5FD-3B68-8EB0-5D28-B1E303156518}|TheMandavoshka.Web\\TheMandavoshka.Web.csproj|c:\\development\\projects\\ai_photo_sorter\\themandavoshka\\themandavoshka\\themandavoshka.web\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AFF9C5FD-3B68-8EB0-5D28-B1E303156518}|TheMandavoshka.Web\\TheMandavoshka.Web.csproj|solutionrelative:themandavoshka.web\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFF9C5FD-3B68-8EB0-5D28-B1E303156518}|TheMandavoshka.Web\\TheMandavoshka.Web.csproj|c:\\development\\projects\\ai_photo_sorter\\themandavoshka\\themandavoshka\\themandavoshka.web\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AFF9C5FD-3B68-8EB0-5D28-B1E303156518}|TheMandavoshka.Web\\TheMandavoshka.Web.csproj|solutionrelative:themandavoshka.web\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFF9C5FD-3B68-8EB0-5D28-B1E303156518}|TheMandavoshka.Web\\TheMandavoshka.Web.csproj|c:\\development\\projects\\ai_photo_sorter\\themandavoshka\\themandavoshka\\themandavoshka.web\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AFF9C5FD-3B68-8EB0-5D28-B1E303156518}|TheMandavoshka.Web\\TheMandavoshka.Web.csproj|solutionrelative:themandavoshka.web\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFF9C5FD-3B68-8EB0-5D28-B1E303156518}|TheMandavoshka.Web\\TheMandavoshka.Web.csproj|c:\\development\\projects\\ai_photo_sorter\\themandavoshka\\themandavoshka\\themandavoshka.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFF9C5FD-3B68-8EB0-5D28-B1E303156518}|TheMandavoshka.Web\\TheMandavoshka.Web.csproj|solutionrelative:themandavoshka.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Development\\Projects\\AI_photo_sorter\\TheMandavoshka\\TheMandavoshka\\TheMandavoshka.Web\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "TheMandavoshka.Web\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Development\\Projects\\AI_photo_sorter\\TheMandavoshka\\TheMandavoshka\\TheMandavoshka.Web\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "TheMandavoshka.Web\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-01T15:51:22.191Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Development\\Projects\\AI_photo_sorter\\TheMandavoshka\\TheMandavoshka\\TheMandavoshka.Web\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "TheMandavoshka.Web\\Components\\_Imports.razor",
+              "ToolTip": "C:\\Development\\Projects\\AI_photo_sorter\\TheMandavoshka\\TheMandavoshka\\TheMandavoshka.Web\\Components\\_Imports.razor",
+              "RelativeToolTip": "TheMandavoshka.Web\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-01T15:51:21.095Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Development\\Projects\\AI_photo_sorter\\TheMandavoshka\\TheMandavoshka\\TheMandavoshka.Web\\Components\\App.razor",
+              "RelativeDocumentMoniker": "TheMandavoshka.Web\\Components\\App.razor",
+              "ToolTip": "C:\\Development\\Projects\\AI_photo_sorter\\TheMandavoshka\\TheMandavoshka\\TheMandavoshka.Web\\Components\\App.razor",
+              "RelativeToolTip": "TheMandavoshka.Web\\Components\\App.razor",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-01T15:51:19.257Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Development\\Projects\\AI_photo_sorter\\TheMandavoshka\\TheMandavoshka\\TheMandavoshka.Web\\Program.cs",
+              "RelativeDocumentMoniker": "TheMandavoshka.Web\\Program.cs",
+              "ToolTip": "C:\\Development\\Projects\\AI_photo_sorter\\TheMandavoshka\\TheMandavoshka\\TheMandavoshka.Web\\Program.cs",
+              "RelativeToolTip": "TheMandavoshka.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:51:15.372Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
